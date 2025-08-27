@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with adjustable DPI and long battery life.",
+    "price": 25.99
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "RGB backlit mechanical keyboard with tactile switches for gaming and typing.",
+    "price": 79.99
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "Multiport USB-C hub with HDMI, USB 3.0, and SD card reader support.",
+    "price": 39.99
+  },
+  {
+    "name": "Noise Cancelling Headphones",
+    "description": "Over-ear Bluetooth headphones with active noise cancellation and deep bass.",
+    "price": 129.99
+  },
+  {
+    "name": "Portable SSD",
+    "description": "High-speed 1TB portable SSD with USB 3.2 Gen 2 support.",
+    "price": 149.99
+  }
+]

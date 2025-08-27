@@ -1,5 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./_components/Navbar";
+import Footer from "./_components/Footer";
+import SessionWrapper from "./_providers/SessionWrapper";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,7 +23,15 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+        <SessionWrapper>
+        <Navbar></Navbar>
+        <main className="min-h-screen">
+          
+            {children}
+          
+        </main>
+        <Footer></Footer>
+        </SessionWrapper>
       </body>
     </html>
   );
